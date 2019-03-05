@@ -1,6 +1,6 @@
 Welcome to the Hospital-management-system wiki!
 # Vision
-THE ### "Hospital management system" is a project for developing the health concern of people around the world through online digital platform.Since hospital is associate with the lives of common people and services so i decided to work on this project.
+THE ###"Hospital management system" is a project for developing the health concern of people around the world through online digital platform.Since hospital is associate with the lives of common people and services so i decided to work on this project.
 
 # Content of my project:
  ### the project provides:: 
