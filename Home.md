@@ -15,4 +15,4 @@ content of my project:
 
 ....
 Plan for  implementation:
- present time ..we are trying to build the base of the project.WE are consulting how to develop the system and contents which we have need to build our system.WE also use many tools to communicate with eac
+ present time ..we are trying to build the base of the project.WE are consulting how to develop the system and contents which we have need to build our system.WE also use many tools to communicate with every member of the project .Such as ..toggl ,slack,trello etc
