@@ -18,7 +18,7 @@
 3.JUnit is Open Source Software, released under the Eclipse Public License Version 1.0 and hosted on SourceForge.
 
 **Disadvantages:
-Junit has disadvantages in different testing areas,a major one being that it can only run tests on one JVM.
+1.Junit has disadvantages in different testing areas,a major one being that it can only run tests on one JVM.
 
 
 
@@ -32,6 +32,9 @@ Junit has disadvantages in different testing areas,a major one being that it can
 3.It is designed to cover all categories of tests: unit, functional, end-to-end, integration.
 Offers flexible execution model and can be run either by Ant via build.xml or by an IDE plugin with visual results.
 **Disadvantages:
+1.Automated checks can fail due to many factors. 
+2.Slow feedback.
+3.Not many bugs found.
 
 
 
@@ -42,6 +45,9 @@ Offers flexible execution model and can be run either by Ant via build.xml or by
 1.Symfony Lime is a unit testing and functional testing framework built specifically for the Symfony web application framework which is based on the Test::More Perl library.
 2.The framework is designed to have readable output from tests, including color formatting, by following the Test Anything Protocol which also allows for easy integration with other tools.
 **Disadvantages:
+1.Documentation lacks ample references.
+2.The security mechanism of symfony is hard to use.
+3.File parsing in symfony is a bit difficult task.
 
                                              //////////
 
@@ -51,6 +57,9 @@ Offers flexible execution model and can be run either by Ant via build.xml or by
 2.This software is distributed under the same terms as Ruby.
 Test::Unit 1.2.3 is the original Test::Unit, taken straight from the Ruby distribution. It is being distributed as a gem to allow tool builders to use it as a stand-alone package.
 **Disadvantages:
+1.Testing cannot catch each and every bug in an application.
+2.It is impossible to evaluate every execution path in every software application. ...
+3.There is a limit to the number of scenarios and test data that the developer can use to verify the source code.
 
 
                                        ////////////
@@ -63,6 +72,7 @@ Test::Unit 1.2.3 is the original Test::Unit, taken straight from the Ruby distri
 3.RSpec 3 was released in 2014 and provides verifying doubles, composable matchers and a new syntax that allows RSpec to be used with no monkey patching.
 
 **Disadvantages:
+1.RSpec does not appear to have explicit built-in support for external data source-based testing.
 
 
 
