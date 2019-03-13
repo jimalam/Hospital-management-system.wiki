@@ -1,1 +1,2 @@
-abc
+* [Registration(2NF)](https://drive.google.com/file/d/1-xTHTWzywYwEmLoixjEgkrvRItYBno43/view?usp=sharing)
+* [Registration(3NF)](https://drive.google.com/file/d/1-FMSmXIIaAaqZ9SC2ksER72xj3nGwTPd/view?usp=sharing)abc
