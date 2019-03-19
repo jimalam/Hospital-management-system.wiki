@@ -5,4 +5,10 @@
 ## Images:
 https://github.com/jimalam/Hospital-management-system/blob/master/IMG_20190313_210149.jpg
 
+https://github.com/jimalam/Hospital-management-system/blob/master/IMG_20190313_210126.jpg
+
+https://github.com/jimalam/Hospital-management-system/blob/master/IMG_20190313_210100.jpg
+
+https://github.com/jimalam/Hospital-management-system/blob/master/IMG_20190313_210052.jpg
+
 https://github.com/jimalam/Hospital-management-system/blob/master/IMG_20190313_230753.jpg
